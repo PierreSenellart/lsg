@@ -23,6 +23,7 @@
  */
 
 #include <ios>
+#include <ostream>
 #include <stdexcept>
 #include <cstdio>
 #include <map>

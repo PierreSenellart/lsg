@@ -373,7 +373,6 @@ namespace lsg {
   void MutableGraph::writeValues(FILE *f) const
   {
     node_t size=values.size();
-    std::cerr << "Writing " << size << " values from " << ftell(f) << std::endl;
 
     for(node_t i=0;i<size;++i)
       fwrite(&values[i],sizeof(value_t),1,f);

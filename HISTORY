@@ -1,3 +1,8 @@
+2026/11/01, 1.0.5
+  New Ancestors tool; support for large graphs (64-bit offsets); fix
+  loading of graphs with repeated edges; move to C++17; build fixes for
+  recent compilers.
+
 2020/10/13, 1.0.4
  Compilation for modern systems; move to Github.
 
