@@ -1,3 +1,10 @@
+2026/12/17, 1.0.6
+  Fix loading of vectors from files, which affected Idftrans and
+  ComputeInvariantMeasure with a starting measure (bug introduced in
+  1.0.4); restore the original copyright notice in LICENSE. Note that
+  graph files built with version 1.0.4 or earlier cannot be read by
+  versions 1.0.5 and later, and have to be rebuilt.
+
 2026/11/01, 1.0.5
   New Ancestors tool; support for large graphs (64-bit offsets); fix
   loading of graphs with repeated edges; move to C++17; build fixes for
