@@ -116,13 +116,13 @@ namespace lsg {
       return;
 
     unsigned int s;
-    if(fread(&s,sizeof(unsigned int),1,f)!=sizeof(unsigned int))
+    if(fread(&s,sizeof(unsigned int),1,f)!=1)
       return;
 
     resize(s);
 
     for(unsigned int i=0;i<s;++i)
-      if(fread(&(*this)[i],sizeof(double),1,f)!=sizeof(double))
+      if(fread(&(*this)[i],sizeof(double),1,f)!=1)
         return;
 
     fclose(f);
